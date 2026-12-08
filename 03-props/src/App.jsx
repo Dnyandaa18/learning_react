@@ -3,7 +3,8 @@ const App = () => {
   return (
     <div>
       <div className="parent">
-        <Card />
+        <Card user="Dnyanda Taur" age="20"/>
+        <Card user="John Doe" age="25"/>
       </div>
     </div>
   )
