@@ -1,11 +1,11 @@
-import button_css from './button.component.css'
+import styles from './button.module.css'
 
-const button = () => {
+const Button = () => {
   return (
-    <div className={button_css}>
+    <button className={styles.btn}>
       This is second button.
-    </div>
+    </button>
   )
 }
 
-export default button
+export default Button
