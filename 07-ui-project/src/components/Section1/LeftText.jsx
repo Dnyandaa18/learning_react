@@ -1,17 +1,17 @@
 import 'remixicon/fonts/remixicon.css'
 const LeftText = () => {
   return (
-    <div>
-      <div className="h-full w-1/4 bg-amber-700 py-5 px-5">
+    <div className="h-full w-1/4 min-w-0 flex flex-col justify-between bg-amber-700 py-5 px-5">
+      <div>
     
       <h3 className='text-bold text-3xl'>Prospective <br /><span>Customer</span> <br/>
       Segmentation</h3>
-      
+      <br></br>
       <p className='text-wrap'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
       </div>
 
-      <div className='text-3xl'>
-      <i className="ri-arrow-right-up-long-line"></i>
+      <div className='text-3xl seld-end mt-auto'>
+        <i class="ri-arrow-right-up-fill"></i>
       </div>
     </div>
   )
