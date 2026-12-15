@@ -1,0 +1,16 @@
+h1{
+    font-size: 100px;
+    align-items: center;
+    background-color: rgb(215, 232, 247);
+    width: fit-content;
+    padding: 10px 70px;
+    margin: 10px;
+    border-radius:20px;
+}
+
+button{
+    padding: 5px;
+    width:fit-content;
+    font-size:medium;
+    margin: 10px;
+}
